@@ -1,17 +1,17 @@
 # FPL WEEKLY ANALYSIS REPORT
-Generated: 2026-12-04 17:39:13
+Generated: 2026-12-12 02:03:28
 
 ## Team Overview
 | Team | Team ID | Value | Bank | Free transfers | Transfers used | Captain pick |
 |------|---------|-------|------|----------------|----------------|--------------|
-| Suresh's Invincibles | 7100718 | 100.7m | 3.3m | 1 | 0 | Wirtz |
-| Frogs FC | 7194103 | 100.7m | 0.7m | 1 | 0 | Gibbs-White |
-| ro$a parks the buss | 8176746 | 100.4m | 3.1m | 1 | 0 | Szoboszlai |
+| Suresh's Invincibles | 7100718 | 100.4m | 4.8m | 0 | 2 | Barnes |
+| Frogs FC | 7194103 | 100.8m | 0.7m | 1 | 0 | Calvert-Lewin |
+| ro$a parks the buss | 8176746 | 100.1m | 3.1m | 1 | 0 | Haaland |
 
 ---
 
 # FPL WEEKLY ANALYSIS REPORT - Suresh's Invincibles
-Generated: 2026-12-04 17:39:11
+Generated: 2026-12-12 02:03:27
 Manager: Suresh K
 Team: Suresh's Invincibles
 Team ID: 7100718
@@ -20,15 +20,15 @@ Team ID: 7100718
 
 | Team | Value | Bank | Free transfers | Transfers used | Captain pick |
 |------|-------|------|----------------|----------------|--------------|
-| Suresh's Invincibles | £100.7m | £3.3m | 1 | 0 | Wirtz |
+| Suresh's Invincibles | £100.4m | £4.8m | 0 | 2 | Barnes |
 
 ## Risk Snapshot
 
 ```mermaid
 pie title Team Risk Distribution
-    "Low" : 7
-    "Medium" : 6
-    "High" : 2
+    "Low" : 5
+    "Medium" : 9
+    "High" : 1
 ```
 
 ## Captaincy Comparison
@@ -36,23 +36,23 @@ pie title Team Risk Distribution
 ```mermaid
 xychart-beta
     title Expected Points Next GW
-    x-axis [Wirtz, Tavernier, Ødegaard]
+    x-axis [Barnes, Wirtz, Muniz]
     y-axis "Expected xP" 0 --> 12
-    bar [11.0, 5.5, 4.8]
+    bar [8.2, 8.2, 6.8]
 ```
 
 ## Risk Table
 
 | Player | Pos | Form | xP | FDR | Risk | Cost |
 |--------|-----|------|----|-----|------|------|
-| Lecomte | GK | 0.0 ░░░░░░░░ | 0.0 | 3.4 | High | £4.0m |
-| Tarkowski | DEF | -0.5 ░░░░░░░░ | 0.0 | 2.8 | High | £6.1m |
-| Dasilva | DEF | 0.2 ░░░░░░░░ | 0.2 | 3.4 | Medium | £4.0m |
-| Kostoulas | FWD | 1.2 ░░░░░░░░ | 1.2 | 2.6 | Medium | £5.6m |
-| Pickford | GK | 1.8 █░░░░░░░ | 1.8 | 2.8 | Medium | £5.5m |
-| Palmer | MID | 2.0 █░░░░░░░ | 2.0 | 3.2 | Medium | £9.6m |
-| Calafiori | DEF | 1.8 █░░░░░░░ | 1.8 | 2.8 | Medium | £5.7m |
-| Cherki | MID | 2.5 ██░░░░░░ | 2.5 | 3.2 | Medium | £7.6m |
+| Lecomte | GK | 0.0 ░░░░░░░░ | 0.0 | 3.2 | High | £4.0m |
+| Tarkowski | DEF | -1.0 ░░░░░░░░ | -1.0 | 3.0 | Medium | £6.1m |
+| Dasilva | DEF | 0.2 ░░░░░░░░ | 0.2 | 3.6 | Medium | £4.0m |
+| Pickford | GK | 1.5 █░░░░░░░ | 1.5 | 3.0 | Medium | £5.5m |
+| Calafiori | DEF | 0.8 ░░░░░░░░ | 0.8 | 2.6 | Medium | £5.6m |
+| N.Jackson | FWD | 1.8 █░░░░░░░ | 1.8 | 3.4 | Medium | £7.1m |
+| Ødegaard | MID | 2.5 ██░░░░░░ | 2.5 | 2.6 | Medium | £6.6m |
+| Palmer | MID | 2.8 ██░░░░░░ | 2.8 | 3.0 | Medium | £9.5m |
 
 ## ⚠️ Players to Consider Transferring Out
 
@@ -60,86 +60,86 @@ xychart-beta
 - **INJURED/UNAVAILABLE** - Achilles injury - Unknown return date
 - Poor form (0.0)
 - Low expected points (0.0)
-- Next 3 fixtures: Everton(A, FDR:3), Brentford(H, FDR:3), Leeds(A, FDR:3)
-- Free transfers available: 1
-- Suggested move: Lecomte OUT -> Roefs IN
-- Net cost: £0.8m
-- Transfer hit if no free transfer: £0.0m
-- Value score: 1.21 xP per £m
-- Target reason: form 5.8, xP 5.8, fixtures Newcastle(A, FDR:3), Nott'm Forest(H, FDR:3), Crystal Palace(H, FDR:2)
+- Next 3 fixtures: Brentford(H, FDR:3), Leeds(A, FDR:3), Brighton(H, FDR:4)
+- Free transfers available: 0
+- Suggested move: Lecomte OUT -> Tzolakis IN
+- Net cost: £0.7m
+- Transfer hit if no free transfer: £0.7m
+- Value score: 1.32 xP per £m
+- Target reason: form 6.2, xP 6.2, fixtures Spurs(H, FDR:3), Man City(A, FDR:5), Liverpool(H, FDR:4)
 
 | Out | In | Net cost | xP/£m | Notes |
 |-----|----|----------|-------|-------|
-| Lecomte | Roefs | £0.8m | 1.21 | Free transfer available |
+| Lecomte | Tzolakis | £0.7m | 1.32 | Transfer hit applies |
 
 ---
 
 ### Tarkowski (DEF) - Everton - £6.1m
-- **INJURED/UNAVAILABLE** - Suspended until 13 Dec
-- Poor form (-0.5)
-- Low expected points (0.0)
-- Next 3 fixtures: Fulham(H, FDR:2), Brighton(A, FDR:4), Nott'm Forest(A, FDR:2)
-- Free transfers available: 1
+- Poor form (-1.0)
+- Low expected points (-1.0)
+- Next 3 fixtures: Brighton(A, FDR:4), Nott'm Forest(A, FDR:2), Sunderland(H, FDR:2)
+- Free transfers available: 0
 - Suggested move: Tarkowski OUT -> Hill IN
 - Net cost: £-0.3m
 - Transfer hit if no free transfer: £0.0m
-- Value score: 1.29 xP per £m
-- Target reason: form 7.5, xP 7.5, fixtures Hull City(H, FDR:2), Arsenal(A, FDR:5), Coventry City(H, FDR:2)
+- Value score: 1.17 xP per £m
+- Target reason: form 6.8, xP 6.8, fixtures Arsenal(A, FDR:5), Coventry City(H, FDR:2), Spurs(A, FDR:3)
 
 | Out | In | Net cost | xP/£m | Notes |
 |-----|----|----------|-------|-------|
-| Tarkowski | Hill | £-0.3m | 1.29 | Free transfer available |
+| Tarkowski | Hill | £-0.3m | 1.17 | Transfer hit applies |
 
 ---
 
 ### Dasilva (DEF) - Coventry City - £4.0m
 - Poor form (0.2)
+- Difficult fixtures (avg difficulty: 3.6)
 - Low expected points (0.2)
-- Next 3 fixtures: Man Utd(A, FDR:3), Aston Villa(H, FDR:3), Bournemouth(A, FDR:4)
-- Free transfers available: 1
+- Next 3 fixtures: Aston Villa(H, FDR:3), Bournemouth(A, FDR:4), Chelsea(H, FDR:4)
+- Free transfers available: 0
 - Suggested move: Dasilva OUT -> Hill IN
 - Net cost: £1.8m
-- Transfer hit if no free transfer: £0.0m
-- Value score: 1.29 xP per £m
-- Target reason: form 7.5, xP 7.5, fixtures Hull City(H, FDR:2), Arsenal(A, FDR:5), Coventry City(H, FDR:2)
+- Transfer hit if no free transfer: £1.8m
+- Value score: 1.17 xP per £m
+- Target reason: form 6.8, xP 6.8, fixtures Arsenal(A, FDR:5), Coventry City(H, FDR:2), Spurs(A, FDR:3)
 
 | Out | In | Net cost | xP/£m | Notes |
 |-----|----|----------|-------|-------|
-| Dasilva | Hill | £1.8m | 1.29 | Free transfer available |
-
----
-
-### Kostoulas (FWD) - Brighton - £5.6m
-- Poor form (1.2)
-- Low expected points (1.2)
-- Next 3 fixtures: Nott'm Forest(A, FDR:2), Everton(H, FDR:3), Ipswich Town(H, FDR:2)
-- Free transfers available: 1
-- Suggested move: Kostoulas OUT -> Muniz IN
-- Net cost: £-0.3m
-- Transfer hit if no free transfer: £0.0m
-- Value score: 1.42 xP per £m
-- Target reason: form 7.5, xP 7.5, fixtures Everton(A, FDR:3), Brentford(H, FDR:3), Leeds(A, FDR:3)
-
-| Out | In | Net cost | xP/£m | Notes |
-|-----|----|----------|-------|-------|
-| Kostoulas | Muniz | £-0.3m | 1.42 | Free transfer available |
+| Dasilva | Hill | £1.8m | 1.17 | Transfer hit applies |
 
 ---
 
 ### Pickford (GK) - Everton - £5.5m
-- Poor form (1.8)
-- Low expected points (1.8)
-- Next 3 fixtures: Fulham(H, FDR:2), Brighton(A, FDR:4), Nott'm Forest(A, FDR:2)
-- Free transfers available: 1
-- Suggested move: Pickford OUT -> Roefs IN
-- Net cost: £-0.7m
+- Poor form (1.5)
+- Low expected points (1.5)
+- Next 3 fixtures: Brighton(A, FDR:4), Nott'm Forest(A, FDR:2), Sunderland(H, FDR:2)
+- Free transfers available: 0
+- Suggested move: Pickford OUT -> Tzolakis IN
+- Net cost: £-0.8m
 - Transfer hit if no free transfer: £0.0m
-- Value score: 1.21 xP per £m
-- Target reason: form 5.8, xP 5.8, fixtures Newcastle(A, FDR:3), Nott'm Forest(H, FDR:3), Crystal Palace(H, FDR:2)
+- Value score: 1.32 xP per £m
+- Target reason: form 6.2, xP 6.2, fixtures Spurs(H, FDR:3), Man City(A, FDR:5), Liverpool(H, FDR:4)
 
 | Out | In | Net cost | xP/£m | Notes |
 |-----|----|----------|-------|-------|
-| Pickford | Roefs | £-0.7m | 1.21 | Free transfer available |
+| Pickford | Tzolakis | £-0.8m | 1.32 | Transfer hit applies |
+
+---
+
+### Calafiori (DEF) - Arsenal - £5.6m
+- Poor form (0.8)
+- Low expected points (0.8)
+- Next 3 fixtures: Bournemouth(H, FDR:3), Man Utd(H, FDR:3), Crystal Palace(A, FDR:2)
+- Free transfers available: 0
+- Suggested move: Calafiori OUT -> Hill IN
+- Net cost: £0.2m
+- Transfer hit if no free transfer: £0.2m
+- Value score: 1.17 xP per £m
+- Target reason: form 6.8, xP 6.8, fixtures Arsenal(A, FDR:5), Coventry City(H, FDR:2), Spurs(A, FDR:3)
+
+| Out | In | Net cost | xP/£m | Notes |
+|-----|----|----------|-------|-------|
+| Calafiori | Hill | £0.2m | 1.17 | Transfer hit applies |
 
 ---
 
@@ -147,34 +147,25 @@ xychart-beta
 
 | Player | Pos | Team | Form | xP | Fixtures |
 |--------|-----|------|------|----|----------|
-| Wirtz | MID | Liverpool | 11.0 | 11.0 | Chelsea(A, FDR:4), Leeds(H, FDR:3), Spurs(H, FDR:3) |
-| Tavernier | MID | Bournemouth | 5.5 | 5.5 | Hull City(H, FDR:2), Arsenal(A, FDR:5), Coventry City(H, FDR:2) |
-| Isak | FWD | Liverpool | 4.2 | 4.2 | Chelsea(A, FDR:4), Leeds(H, FDR:3), Spurs(H, FDR:3) |
-| Ødegaard | MID | Arsenal | 4.8 | 4.8 | Spurs(A, FDR:3), Bournemouth(H, FDR:3), Man Utd(H, FDR:3) |
-| Van Hecke | DEF | Spurs | 4.2 | 4.2 | Arsenal(H, FDR:4), Hull City(A, FDR:2), Liverpool(A, FDR:4) |
+| Wirtz | MID | Liverpool | 8.2 | 8.2 | Leeds(H, FDR:3), Spurs(H, FDR:3), Hull City(A, FDR:2) |
+| Barnes | MID | Newcastle | 8.2 | 8.2 | Ipswich Town(A, FDR:2), Brentford(A, FDR:4), Man City(H, FDR:4) |
+| Muniz | FWD | Fulham | 6.8 | 6.8 | Brentford(H, FDR:3), Leeds(A, FDR:3), Brighton(H, FDR:4) |
+| Tavernier | MID | Bournemouth | 5.2 | 5.2 | Arsenal(A, FDR:5), Coventry City(H, FDR:2), Spurs(A, FDR:3) |
+| De Cuyper | DEF | Brighton | 3.5 | 3.5 | Everton(H, FDR:3), Ipswich Town(H, FDR:2), Fulham(A, FDR:3) |
 
 ## 👑 Captain Recommendations
 
-1. **Wirtz** - Expected: 11.0 points | Next fixture: Chelsea
-2. **Tavernier** - Expected: 5.5 points | Next fixture: Hull City
-3. **Ødegaard** - Expected: 4.8 points | Next fixture: Spurs
-
-## Best Single Transfer
-
-- OUT: Tarkowski (DEF)
-- IN: Hill (DEF)
-- Net cost: £-0.3m
-- Estimated transfer hit: £0.0m
-- Value score: 1.29 xP per £m
-- Reason: best low-risk, high-value move under your current transfer constraints
+1. **Barnes** - Expected: 8.2 points | Next fixture: Ipswich Town
+2. **Wirtz** - Expected: 8.2 points | Next fixture: Leeds
+3. **Muniz** - Expected: 6.8 points | Next fixture: Brentford
 
 ## Transfer Strategy
 
-- You have 1 free transfer(s) available this GW.
-- Prioritize moves that improve xP without a transfer hit or with a small net cost.
-- If a player has poor fixtures or poor form, the best move is often a cheaper, higher-xP alternative in the same position.
+- No free transfers available this GW.
+- Favor low-net-cost moves and only do transfers that materially improve xP or fixture difficulty.
+- If the net cost is high, make sure the incoming player has stronger expected points and fixtures than the outgoing player.
 # FPL WEEKLY ANALYSIS REPORT - Frogs FC
-Generated: 2026-12-04 17:39:12
+Generated: 2026-12-12 02:03:27
 Manager: Sanvika Suresh
 Team: Frogs FC
 Team ID: 7194103
@@ -183,14 +174,14 @@ Team ID: 7194103
 
 | Team | Value | Bank | Free transfers | Transfers used | Captain pick |
 |------|-------|------|----------------|----------------|--------------|
-| Frogs FC | £100.7m | £0.7m | 1 | 0 | Gibbs-White |
+| Frogs FC | £100.8m | £0.7m | 1 | 0 | Calvert-Lewin |
 
 ## Risk Snapshot
 
 ```mermaid
 pie title Team Risk Distribution
-    "Low" : 8
-    "Medium" : 7
+    "Low" : 10
+    "Medium" : 5
     "High" : 0
 ```
 
@@ -199,85 +190,71 @@ pie title Team Risk Distribution
 ```mermaid
 xychart-beta
     title Expected Points Next GW
-    x-axis [Gibbs-White, Evanilson, Haaland]
+    x-axis [Calvert-Lewin, Gibbs-White, Tzolakis]
     y-axis "Expected xP" 0 --> 12
-    bar [7.0, 6.0, 5.2]
+    bar [7.8, 6.5, 6.2]
 ```
 
 ## Risk Table
 
 | Player | Pos | Form | xP | FDR | Risk | Cost |
 |--------|-----|------|----|-----|------|------|
-| Penders | GK | 0.5 ░░░░░░░░ | 0.5 | 3.2 | Medium | £4.4m |
-| Diop | DEF | 1.2 ░░░░░░░░ | 1.2 | 3.4 | Medium | £3.8m |
-| Cunha | MID | 2.0 █░░░░░░░ | 2.0 | 2.8 | Medium | £7.7m |
-| Castagne | DEF | 2.0 █░░░░░░░ | 2.0 | 3.4 | Medium | £4.5m |
-| Ayari | MID | 2.2 █░░░░░░░ | 2.2 | 2.6 | Medium | £5.4m |
-| Rogers | MID | 2.8 ██░░░░░░ | 2.8 | 3.2 | Medium | £8.1m |
-| Branthwaite | DEF | 3.0 ██░░░░░░ | 3.0 | 2.8 | Low | £5.5m |
-| Gabriel | DEF | 3.0 ██░░░░░░ | 3.0 | 2.8 | Low | £8.1m |
+| Penders | GK | 0.0 ░░░░░░░░ | 0.0 | 3.0 | Medium | £4.4m |
+| Diop | DEF | 1.2 ░░░░░░░░ | 1.2 | 3.8 | Medium | £3.8m |
+| Castagne | DEF | 0.5 ░░░░░░░░ | 0.5 | 3.2 | Medium | £4.5m |
+| Ayari | MID | 2.2 █░░░░░░░ | 2.2 | 2.8 | Medium | £5.4m |
+| Rogers | MID | 3.0 ██░░░░░░ | 3.0 | 3.0 | Low | £8.0m |
+| Branthwaite | DEF | 3.8 ███░░░░░ | 3.8 | 3.0 | Low | £5.5m |
+| Cunha | MID | 4.2 ███░░░░░ | 4.2 | 3.2 | Low | £7.8m |
+| Gabriel | DEF | 3.5 ██░░░░░░ | 3.5 | 2.6 | Low | £8.2m |
 
 ## ⚠️ Players to Consider Transferring Out
 
 ### Penders (GK) - Chelsea - £4.4m
-- Poor form (0.5)
-- Low expected points (0.5)
-- Next 3 fixtures: Liverpool(H, FDR:4), Man City(A, FDR:5), Aston Villa(H, FDR:3)
+- Poor form (0.0)
+- Low expected points (0.0)
+- Next 3 fixtures: Man City(A, FDR:5), Aston Villa(H, FDR:3), Coventry City(A, FDR:2)
 - Free transfers available: 1
-- Suggested move: Penders OUT -> Roefs IN
-- Net cost: £0.4m
+- Suggested move: Penders OUT -> Tzolakis IN
+- Net cost: £0.3m
 - Transfer hit if no free transfer: £0.0m
-- Value score: 1.21 xP per £m
-- Target reason: form 5.8, xP 5.8, fixtures Newcastle(A, FDR:3), Nott'm Forest(H, FDR:3), Crystal Palace(H, FDR:2)
+- Value score: 1.32 xP per £m
+- Target reason: form 6.2, xP 6.2, fixtures Spurs(H, FDR:3), Man City(A, FDR:5), Liverpool(H, FDR:4)
 
 | Out | In | Net cost | xP/£m | Notes |
 |-----|----|----------|-------|-------|
-| Penders | Roefs | £0.4m | 1.21 | Free transfer available |
+| Penders | Tzolakis | £0.3m | 1.32 | Free transfer available |
 
 ---
 
 ### Diop (DEF) - Ipswich Town - £3.8m
 - Poor form (1.2)
+- Difficult fixtures (avg difficulty: 3.8)
 - Low expected points (1.2)
-- Next 3 fixtures: Leeds(A, FDR:3), Newcastle(H, FDR:3), Brighton(A, FDR:4)
+- Next 3 fixtures: Newcastle(H, FDR:3), Brighton(A, FDR:4), Brentford(H, FDR:3)
 - Free transfers available: 1
-- Suggested move: Diop OUT -> Elvedi IN
-- Net cost: £0.7m
-- Transfer hit if no free transfer: £0.0m
-- Value score: 1.16 xP per £m
-- Target reason: form 5.2, xP 5.2, fixtures Ipswich Town(H, FDR:2), Liverpool(A, FDR:4), Fulham(H, FDR:2)
-
-| Out | In | Net cost | xP/£m | Notes |
-|-----|----|----------|-------|-------|
-| Diop | Elvedi | £0.7m | 1.16 | Free transfer available |
-
----
-
-### Cunha (MID) - Man Utd - £7.7m
-- Poor form (2.0)
-- Next 3 fixtures: Coventry City(H, FDR:2), Crystal Palace(A, FDR:2), Arsenal(A, FDR:5)
-- Free transfers available: 1
-- Suggested move: Cunha OUT -> Wirtz IN
-- Net cost: £0.1m
+- Suggested move: Diop OUT -> Hume IN
+- Net cost: £0.3m
 - Transfer hit if no free transfer: £0.0m
 - Value score: 1.41 xP per £m
-- Target reason: form 11.0, xP 11.0, fixtures Chelsea(A, FDR:4), Leeds(H, FDR:3), Spurs(H, FDR:3)
+- Target reason: form 5.8, xP 5.8, fixtures Nott'm Forest(H, FDR:3), Crystal Palace(H, FDR:2), Everton(A, FDR:3)
 
 | Out | In | Net cost | xP/£m | Notes |
 |-----|----|----------|-------|-------|
-| Cunha | Wirtz | £0.1m | 1.41 | Free transfer available |
+| Diop | Hume | £0.3m | 1.41 | Free transfer available |
 
 ---
 
 ### Castagne (DEF) - Fulham - £4.5m
-- Poor form (2.0)
-- Next 3 fixtures: Everton(A, FDR:3), Brentford(H, FDR:3), Leeds(A, FDR:3)
+- Poor form (0.5)
+- Low expected points (0.5)
+- Next 3 fixtures: Brentford(H, FDR:3), Leeds(A, FDR:3), Brighton(H, FDR:4)
 - Free transfers available: 1
 - Suggested move: Castagne OUT -> Ajer IN
 - Net cost: £0.1m
 - Transfer hit if no free transfer: £0.0m
 - Value score: 1.30 xP per £m
-- Target reason: form 6.0, xP 6.0, fixtures Man City(H, FDR:4), Fulham(A, FDR:3), Newcastle(H, FDR:3)
+- Target reason: form 6.0, xP 6.0, fixtures Fulham(A, FDR:3), Newcastle(H, FDR:3), Ipswich Town(A, FDR:2)
 
 | Out | In | Net cost | xP/£m | Notes |
 |-----|----|----------|-------|-------|
@@ -287,17 +264,17 @@ xychart-beta
 
 ### Ayari (MID) - Brighton - £5.4m
 - Poor form (2.2)
-- Next 3 fixtures: Nott'm Forest(A, FDR:2), Everton(H, FDR:3), Ipswich Town(H, FDR:2)
+- Next 3 fixtures: Everton(H, FDR:3), Ipswich Town(H, FDR:2), Fulham(A, FDR:3)
 - Free transfers available: 1
-- Suggested move: Ayari OUT -> Alysson IN
-- Net cost: £-0.5m
+- Suggested move: Ayari OUT -> Rudoni IN
+- Net cost: £-0.3m
 - Transfer hit if no free transfer: £0.0m
-- Value score: 1.39 xP per £m
-- Target reason: form 6.8, xP 6.8, fixtures Crystal Palace(H, FDR:2), Coventry City(A, FDR:2), Chelsea(A, FDR:4)
+- Value score: 1.47 xP per £m
+- Target reason: form 7.5, xP 7.5, fixtures Aston Villa(H, FDR:3), Bournemouth(A, FDR:4), Chelsea(H, FDR:4)
 
 | Out | In | Net cost | xP/£m | Notes |
 |-----|----|----------|-------|-------|
-| Ayari | Alysson | £-0.5m | 1.39 | Free transfer available |
+| Ayari | Rudoni | £-0.3m | 1.47 | Free transfer available |
 
 ---
 
@@ -305,25 +282,25 @@ xychart-beta
 
 | Player | Pos | Team | Form | xP | Fixtures |
 |--------|-----|------|------|----|----------|
-| Gibbs-White | MID | Nott'm Forest | 7.0 | 7.0 | Brighton(H, FDR:4), Sunderland(A, FDR:3), Everton(H, FDR:3) |
-| Evanilson | FWD | Bournemouth | 6.0 | 6.0 | Hull City(H, FDR:2), Arsenal(A, FDR:5), Coventry City(H, FDR:2) |
-| Haaland | FWD | Man City | 5.2 | 5.2 | Brentford(A, FDR:4), Chelsea(H, FDR:4), Hull City(H, FDR:2) |
-| Tzolakis | GK | Hull City | 5.0 | 5.0 | Bournemouth(A, FDR:4), Spurs(H, FDR:3), Man City(A, FDR:5) |
-| Calvert-Lewin | FWD | Leeds | 5.0 | 5.0 | Ipswich Town(H, FDR:2), Liverpool(A, FDR:4), Fulham(H, FDR:2) |
+| Calvert-Lewin | FWD | Leeds | 7.8 | 7.8 | Liverpool(A, FDR:4), Fulham(H, FDR:2), Aston Villa(A, FDR:3) |
+| Haaland | FWD | Man City | 6.2 | 6.2 | Chelsea(H, FDR:4), Hull City(H, FDR:2), Newcastle(A, FDR:3) |
+| Gibbs-White | MID | Nott'm Forest | 6.5 | 6.5 | Sunderland(A, FDR:3), Everton(H, FDR:3), Man Utd(A, FDR:3) |
+| Tzolakis | GK | Hull City | 6.2 | 6.2 | Spurs(H, FDR:3), Man City(A, FDR:5), Liverpool(H, FDR:4) |
+| Dewsbury-Hall | MID | Everton | 4.8 | 4.8 | Brighton(A, FDR:4), Nott'm Forest(A, FDR:2), Sunderland(H, FDR:2) |
 
 ## 👑 Captain Recommendations
 
-1. **Gibbs-White** - Expected: 7.0 points | Next fixture: Brighton
-2. **Evanilson** - Expected: 6.0 points | Next fixture: Hull City
-3. **Haaland** - Expected: 5.2 points | Next fixture: Brentford
+1. **Calvert-Lewin** - Expected: 7.8 points | Next fixture: Liverpool
+2. **Gibbs-White** - Expected: 6.5 points | Next fixture: Sunderland
+3. **Tzolakis** - Expected: 6.2 points | Next fixture: Spurs
 
 ## Best Single Transfer
 
-- OUT: Cunha (MID)
-- IN: Wirtz (MID)
-- Net cost: £0.1m
+- OUT: Rogers (MID)
+- IN: Barnes (MID)
+- Net cost: £-1.6m
 - Estimated transfer hit: £0.0m
-- Value score: 1.41 xP per £m
+- Value score: 1.28 xP per £m
 - Reason: best low-risk, high-value move under your current transfer constraints
 
 ## Transfer Strategy
@@ -332,7 +309,7 @@ xychart-beta
 - Prioritize moves that improve xP without a transfer hit or with a small net cost.
 - If a player has poor fixtures or poor form, the best move is often a cheaper, higher-xP alternative in the same position.
 # FPL WEEKLY ANALYSIS REPORT - ro$a parks the buss
-Generated: 2026-12-04 17:39:13
+Generated: 2026-12-12 02:03:28
 Manager: Mikhail Leo
 Team: ro$a parks the buss
 Team ID: 8176746
@@ -341,7 +318,7 @@ Team ID: 8176746
 
 | Team | Value | Bank | Free transfers | Transfers used | Captain pick |
 |------|-------|------|----------------|----------------|--------------|
-| ro$a parks the buss | £100.4m | £3.1m | 1 | 0 | Szoboszlai |
+| ro$a parks the buss | £100.1m | £3.1m | 1 | 0 | Haaland |
 
 ## Risk Snapshot
 
@@ -357,57 +334,59 @@ pie title Team Risk Distribution
 ```mermaid
 xychart-beta
     title Expected Points Next GW
-    x-axis [Szoboszlai, Silva, Muharemović]
+    x-axis [Haaland, Szoboszlai, Silva]
     y-axis "Expected xP" 0 --> 12
-    bar [7.0, 6.0, 5.2]
+    bar [6.2, 5.8, 5.5]
 ```
 
 ## Risk Table
 
 | Player | Pos | Form | xP | FDR | Risk | Cost |
 |--------|-----|------|----|-----|------|------|
-| Dubravka | GK | 0.0 ░░░░░░░░ | 0.0 | 3.4 | Medium | £3.9m |
-| Walle Egeli | FWD | 0.0 ░░░░░░░░ | 0.0 | 3.4 | Medium | £4.3m |
-| João Pedro | FWD | 0.0 ░░░░░░░░ | 0.0 | 3.2 | High | £7.5m |
-| Egan | DEF | 0.5 ░░░░░░░░ | 0.5 | 3.8 | Medium | £4.0m |
-| M.Sangaré | MID | 1.8 █░░░░░░░ | 1.8 | 2.8 | Medium | £5.3m |
-| Palmer | MID | 2.0 █░░░░░░░ | 2.0 | 3.2 | Medium | £9.6m |
-| Cherki | MID | 2.5 ██░░░░░░ | 2.5 | 3.2 | Medium | £7.6m |
-| Gvardiol | DEF | 3.2 ██░░░░░░ | 3.2 | 3.2 | Low | £5.5m |
+| Dubravka | GK | 0.0 ░░░░░░░░ | 0.0 | 3.6 | Medium | £3.8m |
+| Walle Egeli | FWD | 0.0 ░░░░░░░░ | 0.0 | 3.8 | Medium | £4.3m |
+| João Pedro | FWD | 0.0 ░░░░░░░░ | 0.0 | 3.0 | High | £7.5m |
+| Cherki | MID | 0.5 ░░░░░░░░ | 0.5 | 3.0 | Medium | £7.5m |
+| M.Sangaré | MID | 2.0 █░░░░░░░ | 2.0 | 2.4 | Medium | £5.2m |
+| Egan | DEF | 2.0 █░░░░░░░ | 2.0 | 3.6 | Medium | £3.9m |
+| Palmer | MID | 2.8 ██░░░░░░ | 2.8 | 3.0 | Medium | £9.5m |
+| Gvardiol | DEF | 3.5 ██░░░░░░ | 3.5 | 3.0 | Low | £5.5m |
 
 ## ⚠️ Players to Consider Transferring Out
 
-### Dubravka (GK) - Spurs - £3.9m
+### Dubravka (GK) - Spurs - £3.8m
 - Poor form (0.0)
+- Difficult fixtures (avg difficulty: 3.6)
 - Low expected points (0.0)
-- Next 3 fixtures: Arsenal(H, FDR:4), Hull City(A, FDR:2), Liverpool(A, FDR:4)
+- Next 3 fixtures: Hull City(A, FDR:2), Liverpool(A, FDR:4), Bournemouth(H, FDR:3)
 - Free transfers available: 1
-- Suggested move: Dubravka OUT -> Roefs IN
+- Suggested move: Dubravka OUT -> Tzolakis IN
 - Net cost: £0.9m
 - Transfer hit if no free transfer: £0.0m
-- Value score: 1.21 xP per £m
-- Target reason: form 5.8, xP 5.8, fixtures Newcastle(A, FDR:3), Nott'm Forest(H, FDR:3), Crystal Palace(H, FDR:2)
+- Value score: 1.32 xP per £m
+- Target reason: form 6.2, xP 6.2, fixtures Spurs(H, FDR:3), Man City(A, FDR:5), Liverpool(H, FDR:4)
 
 | Out | In | Net cost | xP/£m | Notes |
 |-----|----|----------|-------|-------|
-| Dubravka | Roefs | £0.9m | 1.21 | Free transfer available |
+| Dubravka | Tzolakis | £0.9m | 1.32 | Free transfer available |
 
 ---
 
 ### Walle Egeli (FWD) - Ipswich Town - £4.3m
 - Poor form (0.0)
+- Difficult fixtures (avg difficulty: 3.8)
 - Low expected points (0.0)
-- Next 3 fixtures: Leeds(A, FDR:3), Newcastle(H, FDR:3), Brighton(A, FDR:4)
+- Next 3 fixtures: Newcastle(H, FDR:3), Brighton(A, FDR:4), Brentford(H, FDR:3)
 - Free transfers available: 1
-- Suggested move: Walle Egeli OUT -> Muniz IN
-- Net cost: £1.0m
+- Suggested move: Walle Egeli OUT -> McBurnie IN
+- Net cost: £1.3m
 - Transfer hit if no free transfer: £0.0m
-- Value score: 1.42 xP per £m
-- Target reason: form 7.5, xP 7.5, fixtures Everton(A, FDR:3), Brentford(H, FDR:3), Leeds(A, FDR:3)
+- Value score: 1.39 xP per £m
+- Target reason: form 7.8, xP 7.8, fixtures Spurs(H, FDR:3), Man City(A, FDR:5), Liverpool(H, FDR:4)
 
 | Out | In | Net cost | xP/£m | Notes |
 |-----|----|----------|-------|-------|
-| Walle Egeli | Muniz | £1.0m | 1.42 | Free transfer available |
+| Walle Egeli | McBurnie | £1.3m | 1.39 | Free transfer available |
 
 ---
 
@@ -415,52 +394,50 @@ xychart-beta
 - **INJURED/UNAVAILABLE** - Thigh injury - Unknown return date
 - Poor form (0.0)
 - Low expected points (0.0)
-- Next 3 fixtures: Liverpool(H, FDR:4), Man City(A, FDR:5), Aston Villa(H, FDR:3)
+- Next 3 fixtures: Man City(A, FDR:5), Aston Villa(H, FDR:3), Coventry City(A, FDR:2)
 - Free transfers available: 1
-- Suggested move: João Pedro OUT -> Muniz IN
-- Net cost: £-2.2m
+- Suggested move: João Pedro OUT -> McBurnie IN
+- Net cost: £-1.9m
 - Transfer hit if no free transfer: £0.0m
-- Value score: 1.42 xP per £m
-- Target reason: form 7.5, xP 7.5, fixtures Everton(A, FDR:3), Brentford(H, FDR:3), Leeds(A, FDR:3)
+- Value score: 1.39 xP per £m
+- Target reason: form 7.8, xP 7.8, fixtures Spurs(H, FDR:3), Man City(A, FDR:5), Liverpool(H, FDR:4)
 
 | Out | In | Net cost | xP/£m | Notes |
 |-----|----|----------|-------|-------|
-| João Pedro | Muniz | £-2.2m | 1.42 | Free transfer available |
+| João Pedro | McBurnie | £-1.9m | 1.39 | Free transfer available |
 
 ---
 
-### Egan (DEF) - Hull City - £4.0m
+### Cherki (MID) - Man City - £7.5m
 - Poor form (0.5)
-- Difficult fixtures (avg difficulty: 3.8)
 - Low expected points (0.5)
-- Next 3 fixtures: Bournemouth(A, FDR:4), Spurs(H, FDR:3), Man City(A, FDR:5)
+- Next 3 fixtures: Chelsea(H, FDR:4), Hull City(H, FDR:2), Newcastle(A, FDR:3)
 - Free transfers available: 1
-- Suggested move: Egan OUT -> Hill IN
-- Net cost: £1.8m
+- Suggested move: Cherki OUT -> Barnes IN
+- Net cost: £-1.1m
 - Transfer hit if no free transfer: £0.0m
-- Value score: 1.29 xP per £m
-- Target reason: form 7.5, xP 7.5, fixtures Hull City(H, FDR:2), Arsenal(A, FDR:5), Coventry City(H, FDR:2)
+- Value score: 1.28 xP per £m
+- Target reason: form 8.2, xP 8.2, fixtures Ipswich Town(A, FDR:2), Brentford(A, FDR:4), Man City(H, FDR:4)
 
 | Out | In | Net cost | xP/£m | Notes |
 |-----|----|----------|-------|-------|
-| Egan | Hill | £1.8m | 1.29 | Free transfer available |
+| Cherki | Barnes | £-1.1m | 1.28 | Free transfer available |
 
 ---
 
-### M.Sangaré (MID) - Brentford - £5.3m
-- Poor form (1.8)
-- Low expected points (1.8)
-- Next 3 fixtures: Man City(H, FDR:4), Fulham(A, FDR:3), Newcastle(H, FDR:3)
+### M.Sangaré (MID) - Brentford - £5.2m
+- Poor form (2.0)
+- Next 3 fixtures: Fulham(A, FDR:3), Newcastle(H, FDR:3), Ipswich Town(A, FDR:2)
 - Free transfers available: 1
-- Suggested move: M.Sangaré OUT -> Wirtz IN
-- Net cost: £2.5m
+- Suggested move: M.Sangaré OUT -> Barnes IN
+- Net cost: £1.2m
 - Transfer hit if no free transfer: £0.0m
-- Value score: 1.41 xP per £m
-- Target reason: form 11.0, xP 11.0, fixtures Chelsea(A, FDR:4), Leeds(H, FDR:3), Spurs(H, FDR:3)
+- Value score: 1.28 xP per £m
+- Target reason: form 8.2, xP 8.2, fixtures Ipswich Town(A, FDR:2), Brentford(A, FDR:4), Man City(H, FDR:4)
 
 | Out | In | Net cost | xP/£m | Notes |
 |-----|----|----------|-------|-------|
-| M.Sangaré | Wirtz | £2.5m | 1.41 | Free transfer available |
+| M.Sangaré | Barnes | £1.2m | 1.28 | Free transfer available |
 
 ---
 
@@ -468,25 +445,25 @@ xychart-beta
 
 | Player | Pos | Team | Form | xP | Fixtures |
 |--------|-----|------|------|----|----------|
-| Szoboszlai | MID | Liverpool | 7.0 | 7.0 | Chelsea(A, FDR:4), Leeds(H, FDR:3), Spurs(H, FDR:3) |
-| Haaland | FWD | Man City | 5.2 | 5.2 | Brentford(A, FDR:4), Chelsea(H, FDR:4), Hull City(H, FDR:2) |
-| Silva | DEF | Bournemouth | 6.0 | 6.0 | Hull City(H, FDR:2), Arsenal(A, FDR:5), Coventry City(H, FDR:2) |
-| Groß | MID | Brighton | 4.8 | 4.8 | Nott'm Forest(A, FDR:2), Everton(H, FDR:3), Ipswich Town(H, FDR:2) |
-| Muharemović | DEF | Leeds | 5.2 | 5.2 | Ipswich Town(H, FDR:2), Liverpool(A, FDR:4), Fulham(H, FDR:2) |
+| Haaland | FWD | Man City | 6.2 | 6.2 | Chelsea(H, FDR:4), Hull City(H, FDR:2), Newcastle(A, FDR:3) |
+| Szoboszlai | MID | Liverpool | 5.8 | 5.8 | Leeds(H, FDR:3), Spurs(H, FDR:3), Hull City(A, FDR:2) |
+| Silva | DEF | Bournemouth | 5.5 | 5.5 | Arsenal(A, FDR:5), Coventry City(H, FDR:2), Spurs(A, FDR:3) |
+| Kelleher | GK | Brentford | 5.2 | 5.2 | Fulham(A, FDR:3), Newcastle(H, FDR:3), Ipswich Town(A, FDR:2) |
+| Muharemović | DEF | Leeds | 3.8 | 3.8 | Liverpool(A, FDR:4), Fulham(H, FDR:2), Aston Villa(A, FDR:3) |
 
 ## 👑 Captain Recommendations
 
-1. **Szoboszlai** - Expected: 7.0 points | Next fixture: Chelsea
-2. **Silva** - Expected: 6.0 points | Next fixture: Hull City
-3. **Muharemović** - Expected: 5.2 points | Next fixture: Ipswich Town
+1. **Haaland** - Expected: 6.2 points | Next fixture: Chelsea
+2. **Szoboszlai** - Expected: 5.8 points | Next fixture: Leeds
+3. **Silva** - Expected: 5.5 points | Next fixture: Arsenal
 
 ## Best Single Transfer
 
-- OUT: M.Sangaré (MID)
-- IN: Wirtz (MID)
-- Net cost: £2.5m
+- OUT: Cherki (MID)
+- IN: Barnes (MID)
+- Net cost: £-1.1m
 - Estimated transfer hit: £0.0m
-- Value score: 1.41 xP per £m
+- Value score: 1.28 xP per £m
 - Reason: best low-risk, high-value move under your current transfer constraints
 
 ## Transfer Strategy
